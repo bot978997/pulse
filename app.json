@@ -28,6 +28,14 @@
     },
     "runtimeVersion": {
       "policy": "fingerprint"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "35db944b-dc1f-4399-84cf-1523c4b060ba"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/35db944b-dc1f-4399-84cf-1523c4b060ba"
     }
   }
 }
